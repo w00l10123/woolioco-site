@@ -1,0 +1,2 @@
+# Keep working notes and scripts off the public website.
+exclude: [CLAUDE.md, README.md, tools]
