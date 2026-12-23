@@ -1,14 +1,3 @@
-// Warehouse video: pause button, and no autoplay for visitors who ask for less motion.
-(function () {
-  var film = document.getElementById('film'), toggle = document.getElementById('film-toggle');
-  function label() { toggle.textContent = film.paused ? 'Play video' : 'Pause video'; }
-  film.addEventListener('play', label);
-  film.addEventListener('pause', label);
-  toggle.addEventListener('click', function () { film.paused ? film.play() : film.pause(); });
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { film.removeAttribute('autoplay'); film.pause(); }
-  label();
-})();
-
 // Contact form: posts to data-endpoint when set, otherwise opens the visitor's email app.
 (function () {
   var form = document.getElementById('contact-form'), status = document.getElementById('form-status');
